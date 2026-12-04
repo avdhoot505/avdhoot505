@@ -3,7 +3,10 @@
 
 <p align="center">
   <a href="https://avdhoot505.github.io">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=64FFDA&center=true&vCenter=true&width=640&lines=Technical+Architect;AI+%26+LLM+Integrations;AI+Agents+%7C+OpenAI+%7C+LangChain;Java+17+%7C+Spring+Boot+%7C+Microservices;Cloud%3A+AWS+%C2%B7+Azure+%C2%B7+GCP" alt="Typing SVG" />
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FFFFFF&center=true&vCenter=true&width=640&lines=Technical+Architect;AI+%26+LLM+Integrations;AI+Agents+%7C+OpenAI+%7C+LangChain;Java+17+%7C+Spring+Boot+%7C+Microservices;Cloud%3A+AWS+%C2%B7+Azure+%C2%B7+GCP">
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=000000&center=true&vCenter=true&width=640&lines=Technical+Architect;AI+%26+LLM+Integrations;AI+Agents+%7C+OpenAI+%7C+LangChain;Java+17+%7C+Spring+Boot+%7C+Microservices;Cloud%3A+AWS+%C2%B7+Azure+%C2%B7+GCP" alt="Typing SVG" />
+    </picture>
   </a>
 </p>
 
