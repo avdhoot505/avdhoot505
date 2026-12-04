@@ -94,14 +94,19 @@ I'm passionate about clean, scalable, secure systems that solve real business pr
 
 <p align="center">
   <a href="https://github.com/avdhoot505">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=avdhoot505&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top Languages" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=avdhoot505&theme=tokyonight" alt="GitHub Profile Summary" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/avdhoot505">
-    <img width="435px" src="https://github-readme-stats.vercel.app/api?username=avdhoot505&show_icons=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+    <img height="170px" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=avdhoot505&theme=tokyonight" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/avdhoot505">
-    <img width="390px" src="https://github-readme-streak-stats.herokuapp.com/?user=avdhoot505&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
+    <img height="170px" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=avdhoot505&theme=tokyonight" alt="Top Languages" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/avdhoot505">
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=avdhoot505&hide_border=true&theme=tokyonight" alt="GitHub Streak" />
   </a>
 </p>
