@@ -51,6 +51,8 @@
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-7C8CFF?logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
 ![AI Governance](https://img.shields.io/badge/AI%20Governance-102230?logoColor=white)
+![AI Risk Management](https://img.shields.io/badge/AI%20Risk%20Management-B91C1C?logoColor=white)
+![Privacy](https://img.shields.io/badge/GDPR%20%7C%20CCPA%20%7C%2043%20Privacy%20Laws-0F766E?logoColor=white)
 ![Blockchain](https://img.shields.io/badge/Blockchain%20Audit%20Trails-121D33?logo=blockchaindotcom&logoColor=white)
 </div>
 <br />
@@ -59,7 +61,7 @@
 
 I'm a results-driven **Technical Architect** with 13+ years of hands-on experience delivering enterprise-grade software in fast-paced, cloud-native environments. I specialise in **Java 17, Spring Boot microservices, cloud infrastructure (AWS, Azure, GCP)** and container orchestration with **Docker & Kubernetes**.
 
-At **Truyo (an IntraEdge company)** I architect AI-driven platforms for privacy compliance and AI governance — LLM-based detection of AI-generated content, compliance and risk policy engines for GDPR/CCPA, secure third-party connectors (e.g. Egnyte), and blockchain-backed audit logging. Before that I spent 6+ years at **Amdocs** delivering mission-critical software for global telecom clients such as T-Mobile and Charter Communications, including onsite delivery in Mexico.
+At **Truyo (an IntraEdge company)** I architect AI-driven platforms for privacy compliance and AI governance — **AI risk management, AI vendor and AI use-case assessments, AI ethics &amp; responsible-use policies**, LLM-based detection of AI-generated content, and compliance engines covering **~43 privacy regulations** worldwide (GDPR, CCPA and 25 other US states, PIPEDA, DPDPA, LGPD and more), plus blockchain-backed audit logging. Before that I spent 6+ years at **Amdocs** delivering mission-critical software for global telecom clients such as T-Mobile and Charter Communications, including onsite delivery in Mexico.
 
 I'm passionate about clean, scalable, secure systems that solve real business problems — and about leading with code, driving technical strategy and mentoring high-performing teams.
 
@@ -73,7 +75,9 @@ I'm passionate about clean, scalable, secure systems that solve real business pr
 
 ## 📦 Key Projects
 
-- **Truyo AI Governance Platform** — governing enterprise AI usage: risk policy automation, compliance workflows, audit trails
+- **Truyo AI Governance Platform** — governing enterprise AI usage: AI risk management, AI vendor &amp; use-case assessments, AI ethics policies, review/approval workflows, audit trails
+- **AI Risk Framework Assessments** — configurable assessments scoring AI use cases and vendors against AI risk frameworks (e.g. Australia's AI Ethics Principles)
+- **Global Privacy Regulation Engine** — ~43 privacy laws across 26 US states, the EU, Canada, India, Brazil, APAC and the Middle East, including health-data law (Washington MHMDA)
 - **AI Compliance Scan Advisor** — cookie banner &amp; tracker detection, privacy-policy readiness and compliance alerts
 - **Preference Management APIs** — scalable consent &amp; preference center APIs, built in record time
 - **Vendor Assessment Directive** — core of Truyo's vendor management module
